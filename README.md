@@ -33,7 +33,7 @@ It follows a structured data analysis workflow — starting from **data cleaning
 ## 📂 Project Structure
 
 - `Debdut_Nandy_Major_Project.ipynb` → Main analysis notebook  
-- `data/` → Dataset used for analysis  
+- `Netflix Dataset.csv` → Dataset used for analysis  
 - `README.md` → Project documentation  
 
 ---
